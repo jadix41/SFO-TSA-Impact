@@ -3,7 +3,7 @@ Jason Adix
 
 # Introduction
 
-I fly a fair amount, and quite literally the only thing I care about when I'm deciding when to leave my house, is the security line. I'm from Milwaukee & Madison, where you you essentially just walk straight through. I thought this was the norm everywhere until I made the grave mistake of flying out of Death's door; O'Hare International Airport. Unfortunately, O'Hare's data was not publicly available, so with the data from San Francisco, I wanted to look into how we could improve this system. 
+I fly a fair amount, and quite literally the only thing I care about when I'm deciding when to leave my house, is the security line. I'm from Milwaukee & Madison, where you you essentially just walk straight through. I thought this was the norm everywhere until I made the grave mistake of flying out of Death's door; O'Hare International Airport. With the data from San Francisco, I wanted to look into how we could improve this system. 
 
 In short, I wanted to know how many lanes SFO needs open and when.
 
@@ -793,8 +793,7 @@ save.
 
 AI assistance was used for the following.
 
-- Organizing the GitHub repository, writing the requirements file and
-  getting the Quarto file to render.
+- Organizing the GitHub repository and getting the Quarto file to render.
 - Writing the script that turns the TSA’s weekly PDFs into a CSV. I
   spot-checked the CSV against the PDFs.
 - Setting up the lane scheduling model in PuLP, which I hadn’t used
